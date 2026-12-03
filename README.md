@@ -1,5 +1,3 @@
-
-```html
 <!-- ===================================================== -->
 <!--                 ARPITA JAIN | GITHUB PROFILE           -->
 <!-- ===================================================== -->
@@ -295,4 +293,3 @@ A safety-focused platform designed to support safer journeys through route risk 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,50:302b63,100:090014&height=120&section=footer"/>
 </p>
-```
