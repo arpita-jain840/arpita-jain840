@@ -167,15 +167,21 @@
 
 ## 🐍 Contribution Journey
 
+<!-- DAILY CODING ACTIVITY GRAPH -->
+
+<h2 align="center">📅 My Coding Journey</h2>
+
 <p align="center">
-  <i>Watch my contributions come to life!</i>
+  <i>Every contribution is a small step towards something bigger.</i>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/arpita-jain840/arpita-jain840/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arpita-jain840&bg_color=0d1117&color=c084fc&line=a78bfa&point=ffffff&area=true&area_color=6d28d9&hide_border=true&custom_title=Daily%20GitHub%20Contribution%20Activity"
+    alt="Daily GitHub Contribution Activity"
+  />
 </p>
-
----
 
 ## 🏆 Achievements
 
